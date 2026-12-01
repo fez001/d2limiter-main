@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="src">
+      <UniqueIdentifier>{34ef91a0-2e99-5173-b93b-60637269e146}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\app">
+      <UniqueIdentifier>{2644641e-b5df-5460-af85-ed521b7d8d95}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\backend">
+      <UniqueIdentifier>{4ba26ed8-e04c-5dda-a287-64b7d7ec6a53}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\bungie">
+      <UniqueIdentifier>{11d2bb9c-b47e-5179-a78d-47d5e1d41eba}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\config">
+      <UniqueIdentifier>{6a7d8e6f-34e9-5ad8-a27f-16a4482a1621}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\core">
+      <UniqueIdentifier>{7091fdd8-90c8-5909-8ed7-3e75c4f5e231}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\input">
+      <UniqueIdentifier>{7a1e5613-c0d1-5a9d-8b4c-09579111d67a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\interception">
+      <UniqueIdentifier>{924df1fb-b351-5425-9c00-f83de751aa1e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\log">
+      <UniqueIdentifier>{270b484a-ad3f-5d9c-80b6-5afcc2f346c9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\modules">
+      <UniqueIdentifier>{9ad46edd-188f-57e6-a043-65be91f1d92b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\run">
+      <UniqueIdentifier>{5d2e8b5d-d44b-542a-9da6-0e6163d2b254}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\system">
+      <UniqueIdentifier>{7b3e419b-8fcd-5d33-9d88-217ed220eb2d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\ui">
+      <UniqueIdentifier>{a8de173c-e4ca-5200-a9d2-76ebdceab319}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\app\Version.h">
+      <Filter>src\app</Filter>
+    </ClInclude>
+    <ClInclude Include="src\backend\WinDivertBackend.h">
+      <Filter>src\backend</Filter>
+    </ClInclude>
+    <ClInclude Include="src\bungie\ClearTracker.h">
+      <Filter>src\bungie</Filter>
+    </ClInclude>
+    <ClInclude Include="src\bungie\Presence.h">
+      <Filter>src\bungie</Filter>
+    </ClInclude>
+    <ClInclude Include="src\bungie\BungieHttp.h">
+      <Filter>src\bungie</Filter>
+    </ClInclude>
+    <ClInclude Include="src\config\Config.h">
+      <Filter>src\config</Filter>
+    </ClInclude>
+    <ClInclude Include="src\config\ConfigBlob.h">
+      <Filter>src\config</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\Packet.h">
+      <Filter>src\core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\PacketProvider.h">
+      <Filter>src\core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\TcpReordering.h">
+      <Filter>src\core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\Tuning.h">
+      <Filter>src\core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\Types.h">
+      <Filter>src\core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\input\ControllerInput.h">
+      <Filter>src\input</Filter>
+    </ClInclude>
+    <ClInclude Include="src\input\HotkeyService.h">
+      <Filter>src\input</Filter>
+    </ClInclude>
+    <ClInclude Include="src\interception\InterceptionManager.h">
+      <Filter>src\interception</Filter>
+    </ClInclude>
+    <ClInclude Include="src\log\PacketLog.h">
+      <Filter>src\log</Filter>
+    </ClInclude>
+    <ClInclude Include="src\modules\Modules.h">
+      <Filter>src\modules</Filter>
+    </ClInclude>
+    <ClInclude Include="src\resource.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="src\run\FirstInputTimer.h">
+      <Filter>src\run</Filter>
+    </ClInclude>
+    <ClInclude Include="src\run\RunTimer.h">
+      <Filter>src\run</Filter>
+    </ClInclude>
+    <ClInclude Include="src\run\SwapFrameTiming.h">
+      <Filter>src\run</Filter>
+    </ClInclude>
+    <ClInclude Include="src\system\FrameLimiter.h">
+      <Filter>src\system</Filter>
+    </ClInclude>
+    <ClInclude Include="src\system\AtomicFile.h">
+      <Filter>src\system</Filter>
+    </ClInclude>
+    <ClInclude Include="src\system\Win32Automation.h">
+      <Filter>src\system</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\Binds.h">
+      <Filter>src\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\Crosshair.h">
+      <Filter>src\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\DestinyIcons.h">
+      <Filter>src\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\Dx.h">
+      <Filter>src\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\KeyDisplay.h">
+      <Filter>src\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\MainScreen.h">
+      <Filter>src\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\OverlayUi.h">
+      <Filter>src\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\Screens.h">
+      <Filter>src\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\SettingsList.h">
+      <Filter>src\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\Theme.h">
+      <Filter>src\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\Widgets.h">
+      <Filter>src\ui</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\backend\WinDivertBackend.cpp">
+      <Filter>src\backend</Filter>
+    </ClCompile>
+    <ClCompile Include="src\bungie\ClearTracker.cpp">
+      <Filter>src\bungie</Filter>
+    </ClCompile>
+    <ClCompile Include="src\bungie\Presence.cpp">
+      <Filter>src\bungie</Filter>
+    </ClCompile>
+    <ClCompile Include="src\config\Config.cpp">
+      <Filter>src\config</Filter>
+    </ClCompile>
+    <ClCompile Include="src\config\ConfigBlob.cpp">
+      <Filter>src\config</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\Packet.cpp">
+      <Filter>src\core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\PacketProvider.cpp">
+      <Filter>src\core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\TcpReordering.cpp">
+      <Filter>src\core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\Tuning.cpp">
+      <Filter>src\core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\input\ControllerInput.cpp">
+      <Filter>src\input</Filter>
+    </ClCompile>
+    <ClCompile Include="src\input\HotkeyService.cpp">
+      <Filter>src\input</Filter>
+    </ClCompile>
+    <ClCompile Include="src\interception\InterceptionManager.cpp">
+      <Filter>src\interception</Filter>
+    </ClCompile>
+    <ClCompile Include="src\log\PacketLog.cpp">
+      <Filter>src\log</Filter>
+    </ClCompile>
+    <ClCompile Include="src\main.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\modules\Modules.cpp">
+      <Filter>src\modules</Filter>
+    </ClCompile>
+    <ClCompile Include="src\run\FirstInputTimer.cpp">
+      <Filter>src\run</Filter>
+    </ClCompile>
+    <ClCompile Include="src\run\RunTimer.cpp">
+      <Filter>src\run</Filter>
+    </ClCompile>
+    <ClCompile Include="src\run\SwapFrameTiming.cpp">
+      <Filter>src\run</Filter>
+    </ClCompile>
+    <ClCompile Include="src\system\FrameLimiter.cpp">
+      <Filter>src\system</Filter>
+    </ClCompile>
+    <ClCompile Include="src\system\Win32Automation.cpp">
+      <Filter>src\system</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\Binds.cpp">
+      <Filter>src\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\Crosshair.cpp">
+      <Filter>src\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\Dx.cpp">
+      <Filter>src\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\KeyDisplay.cpp">
+      <Filter>src\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\MainScreen.cpp">
+      <Filter>src\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\OverlayPaint.cpp">
+      <Filter>src\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\OverlayUi.cpp">
+      <Filter>src\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\Screens.cpp">
+      <Filter>src\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\SettingsList.cpp">
+      <Filter>src\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\Theme.cpp">
+      <Filter>src\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\Widgets.cpp">
+      <Filter>src\ui</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>

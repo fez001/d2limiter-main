@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>18.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{D8E7C2E6-8E4A-4F30-A19F-327293CB2ED1}</ProjectGuid>
+    <RootNamespace>BobLimt</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <PropertyGroup>
+    <OutDir>$(SolutionDir)bin\$(Platform)\$(Configuration)\</OutDir>
+    <IntDir>$(SolutionDir)obj\$(Platform)\$(Configuration)\</IntDir>
+    <TargetName>BobLimt</TargetName>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level4</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;NOMINMAX;_CRT_SECURE_NO_WARNINGS;BOBLIMT_APP_VERSION=\"5.0.110\";%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalIncludeDirectories>$(ProjectDir)src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EntryPointSymbol>mainCRTStartup</EntryPointSymbol>
+      <UACExecutionLevel>RequireAdministrator</UACExecutionLevel>
+      <AdditionalDependencies>User32.lib;Gdi32.lib;Advapi32.lib;Crypt32.lib;Comdlg32.lib;Gdiplus.lib;Shell32.lib;Winhttp.lib;Winmm.lib;Windowscodecs.lib;Ws2_32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level4</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;NOMINMAX;_CRT_SECURE_NO_WARNINGS;NDEBUG;BOBLIMT_APP_VERSION=\"5.0.110\";%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalIncludeDirectories>$(ProjectDir)src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EntryPointSymbol>mainCRTStartup</EntryPointSymbol>
+      <UACExecutionLevel>RequireAdministrator</UACExecutionLevel>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <AdditionalDependencies>User32.lib;Gdi32.lib;Advapi32.lib;Crypt32.lib;Comdlg32.lib;Gdiplus.lib;Shell32.lib;Winhttp.lib;Winmm.lib;Windowscodecs.lib;Ws2_32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="src\app\Version.h" />
+    <ClInclude Include="src\backend\WinDivertBackend.h" />
+    <ClInclude Include="src\bungie\ClearTracker.h" />
+    <ClInclude Include="src\bungie\Presence.h" />
+    <ClInclude Include="src\bungie\BungieHttp.h" />
+    <ClInclude Include="src\config\Config.h" />
+    <ClInclude Include="src\config\ConfigBlob.h" />
+    <ClInclude Include="src\core\Packet.h" />
+    <ClInclude Include="src\core\PacketProvider.h" />
+    <ClInclude Include="src\core\TcpReordering.h" />
+    <ClInclude Include="src\core\Tuning.h" />
+    <ClInclude Include="src\core\Types.h" />
+    <ClInclude Include="src\input\ControllerInput.h" />
+    <ClInclude Include="src\input\HotkeyService.h" />
+    <ClInclude Include="src\interception\InterceptionManager.h" />
+    <ClInclude Include="src\log\PacketLog.h" />
+    <ClInclude Include="src\modules\Modules.h" />
+    <ClInclude Include="src\resource.h" />
+    <ClInclude Include="src\run\FirstInputTimer.h" />
+    <ClInclude Include="src\run\RunTimer.h" />
+    <ClInclude Include="src\run\SwapFrameTiming.h" />
+    <ClInclude Include="src\system\FrameLimiter.h" />
+    <ClInclude Include="src\system\AtomicFile.h" />
+    <ClInclude Include="src\system\Win32Automation.h" />
+    <ClInclude Include="src\ui\Binds.h" />
+    <ClInclude Include="src\ui\Crosshair.h" />
+    <ClInclude Include="src\ui\DestinyIcons.h" />
+    <ClInclude Include="src\ui\Dx.h" />
+    <ClInclude Include="src\ui\KeyDisplay.h" />
+    <ClInclude Include="src\ui\MainScreen.h" />
+    <ClInclude Include="src\ui\OverlayUi.h" />
+    <ClInclude Include="src\ui\Screens.h" />
+    <ClInclude Include="src\ui\SettingsList.h" />
+    <ClInclude Include="src\ui\Theme.h" />
+    <ClInclude Include="src\ui\Widgets.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\backend\WinDivertBackend.cpp" />
+    <ClCompile Include="src\bungie\ClearTracker.cpp" />
+    <ClCompile Include="src\bungie\Presence.cpp" />
+    <ClCompile Include="src\config\Config.cpp" />
+    <ClCompile Include="src\config\ConfigBlob.cpp" />
+    <ClCompile Include="src\core\Packet.cpp" />
+    <ClCompile Include="src\core\PacketProvider.cpp" />
+    <ClCompile Include="src\core\TcpReordering.cpp" />
+    <ClCompile Include="src\core\Tuning.cpp" />
+    <ClCompile Include="src\input\ControllerInput.cpp" />
+    <ClCompile Include="src\input\HotkeyService.cpp" />
+    <ClCompile Include="src\interception\InterceptionManager.cpp" />
+    <ClCompile Include="src\log\PacketLog.cpp" />
+    <ClCompile Include="src\main.cpp" />
+    <ClCompile Include="src\modules\Modules.cpp" />
+    <ClCompile Include="src\run\FirstInputTimer.cpp" />
+    <ClCompile Include="src\run\RunTimer.cpp" />
+    <ClCompile Include="src\run\SwapFrameTiming.cpp" />
+    <ClCompile Include="src\system\FrameLimiter.cpp" />
+    <ClCompile Include="src\system\Win32Automation.cpp" />
+    <ClCompile Include="src\ui\Binds.cpp" />
+    <ClCompile Include="src\ui\Crosshair.cpp" />
+    <ClCompile Include="src\ui\Dx.cpp" />
+    <ClCompile Include="src\ui\KeyDisplay.cpp" />
+    <ClCompile Include="src\ui\MainScreen.cpp" />
+    <ClCompile Include="src\ui\OverlayPaint.cpp" />
+    <ClCompile Include="src\ui\OverlayUi.cpp" />
+    <ClCompile Include="src\ui\Screens.cpp" />
+    <ClCompile Include="src\ui\SettingsList.cpp" />
+    <ClCompile Include="src\ui\Theme.cpp" />
+    <ClCompile Include="src\ui\Widgets.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="BobLimt.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="assets\BobLimt.ico" />
+    <None Include="assets\BobLmtTaskbar.jpg" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+</Project>

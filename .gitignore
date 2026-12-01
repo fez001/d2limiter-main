@@ -1,0 +1,16 @@
+bin/
+obj/
+downloads/
+.vs/
+*.user
+*.VC.db
+*.VC.opendb
+*.suo
+*.pdb
+*.ilk
+*.log
+BobLimt.cfg
+BobLimt.runs
+Summary.md
+PacketLogs/
+tuning.ini

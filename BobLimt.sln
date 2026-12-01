@@ -1,0 +1,21 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.0.0.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{BC8A1FFA-BEE3-4634-8014-F334798102B3}") = "BobLimt", "BobLimt.vcxproj", "{D8E7C2E6-8E4A-4F30-A19F-327293CB2ED1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D8E7C2E6-8E4A-4F30-A19F-327293CB2ED1}.Debug|x64.ActiveCfg = Debug|x64
+		{D8E7C2E6-8E4A-4F30-A19F-327293CB2ED1}.Debug|x64.Build.0 = Debug|x64
+		{D8E7C2E6-8E4A-4F30-A19F-327293CB2ED1}.Release|x64.ActiveCfg = Release|x64
+		{D8E7C2E6-8E4A-4F30-A19F-327293CB2ED1}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
