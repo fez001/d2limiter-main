@@ -1,3 +1,2 @@
-#include "resource.h"
-
+#define IDI_BOBLIMT_APP 101
 // IDI_BOBLIMT_APP ICON "assets\\BobLimt.ico"
